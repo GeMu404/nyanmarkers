@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inicio</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="bg"></div>
+<nav class="rail" aria-label="Carpetas">
+  <div class="vlab">INICIO</div>
+  <div id="tabs" role="tablist"></div>
+  <div class="rail-f"><button id="gear" class="gear" type="button" title="Ajustes (,)" aria-expanded="false">⚙</button></div>
+</nav>
+<header>
+  <div class="clock"><b id="hh"></b><div class="cs"><small id="ss"></small><span id="dia"></span><span id="fecha"></span></div></div>
+  <label class="search"><em>›</em><input id="q" type="search" placeholder="BUSCAR…" autocomplete="off" spellcheck="false" aria-label="Buscar"><kbd>/</kbd></label>
+</header>
+<main id="main"></main>
+<footer id="keys"><span><kbd>TAB</kbd> carpeta</span><span><kbd>1</kbd>-<kbd>9</kbd> abrir</span><span><kbd>←→</kbd> mover</span><span><kbd>↵</kbd> abrir</span><span><kbd>⇧↵</kbd> web</span><span><kbd>E</kbd> editar</span><span><kbd>,</kbd> ajustes</span></footer>
+<p id="aviso" hidden></p>
+
+<aside id="cfg" class="cfg" hidden>
+  <div class="vt">AJUSTES</div>
+  <div class="cbody">
+    <h4>Acento</h4>
+    <div class="sws" id="sws"></div>
+    <div class="seg" data-k="acentoModo"><button data-v="fijo">Fijo</button><button data-v="fondo">Del fondo</button><button data-v="sitio">Por sitio</button></div>
+    <h4>Fondo</h4>
+    <div class="seg" data-k="fondo"><button data-v="color">Color</button><button data-v="imagen">Imagen</button></div>
+    <div class="fila" id="fila-img"><button class="btn" id="b-img" type="button">Elegir imagen</button><button class="btn" id="b-noimg" type="button">Quitar</button></div>
+    <div class="fila" id="fila-color"><span class="lbl">Color base</span><input type="color" id="c-base"></div>
+    <div class="lbl">Velo</div><div class="bars" data-k="velo"></div>
+    <div class="lbl">Desenfoque</div><div class="bars" data-k="blur"></div>
+    <h4>Tarjetas</h4>
+    <div class="seg" data-k="tarjetas"><button data-v="altas">Altas</button><button data-v="compactas">Compactas</button><button data-v="lista">Lista</button></div>
+    <div class="lbl">Tamaño</div><div class="bars" data-k="escala"></div>
+    <label class="tg"><span>Nombres verticales</span><input type="checkbox" data-k="vertical"><b></b></label>
+    <label class="tg"><span>Ícono a color</span><input type="checkbox" data-k="iconoColor"><b></b></label>
+    <h4>Comportamiento</h4>
+    <label class="tg"><span>Frecuentes automáticos</span><input type="checkbox" data-k="frecuentes"><b></b></label>
+    <label class="tg"><span>Abrir en pestaña nueva</span><input type="checkbox" data-k="nuevaPestana"><b></b></label>
+    <label class="tg"><span>Reloj con segundos</span><input type="checkbox" data-k="segundos"><b></b></label>
+    <label class="tg"><span>Reloj 24 h</span><input type="checkbox" data-k="h24"><b></b></label>
+    <div class="lbl">Buscador web</div>
+    <div class="seg" data-k="buscador"><button data-v="ddg">DDG</button><button data-v="google">Google</button><button data-v="bing">Bing</button></div>
+    <div class="lbl">Carpeta de marcadores</div>
+    <select id="raiz" class="fld"></select>
+    <div class="fila fin"><button class="btn" id="b-exp" type="button">Exportar</button><button class="btn" id="b-imp" type="button">Importar</button><button class="btn" id="b-reset" type="button">Reiniciar uso</button></div>
+  </div>
+</aside>
+
+<div id="menu" class="menu" hidden role="menu"></div>
+<dialog id="dlg">
+  <form method="dialog" id="f">
+    <h4 id="dlg-t">Marcador</h4>
+    <input name="n" placeholder="NOMBRE" required aria-label="Nombre">
+    <input name="u" placeholder="https://…" aria-label="Dirección">
+    <div class="fila fin"><button type="button" class="btn" id="cancelar">Cancelar</button><button class="btn on" value="ok">Guardar</button></div>
+  </form>
+</dialog>
+<dialog id="dlg-conf">
+  <p id="conf-txt"></p>
+  <div class="fila fin"><button type="button" class="btn" id="conf-no">Cancelar</button><button type="button" class="btn peligro" id="conf-si">Eliminar</button></div>
+</dialog>
+<input type="file" id="archivo" accept="image/*" hidden>
+<input type="file" id="archivo-cfg" accept="application/json" hidden>
+<script src="app.js"></script>
+</body>
+</html>

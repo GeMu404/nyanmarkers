@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Inicio",
+  "version": "2.0.0",
+  "description": "Pestaña nueva estilo waynyan: lee tus marcadores, frecuentes por uso y búsqueda rápida.",
+  "permissions": ["bookmarks", "favicon"],
+  "chrome_url_overrides": { "newtab": "index.html" },
+  "action": { "default_title": "Inicio" },
+  "icons": { "48": "icons/48.png", "128": "icons/128.png" },
+  "browser_specific_settings": {
+    "gecko": { "id": "inicio@gemu404.cl", "strict_min_version": "115.0" }
+  }
+}
