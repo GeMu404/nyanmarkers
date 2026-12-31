@@ -9,6 +9,10 @@
 *{box-sizing:border-box;margin:0}
 [hidden]{display:none!important}
 html{background:var(--base)}
+html.transparente,html.transparente body{background:transparent}
+html.transparente #bg{background:transparent}
+#fila-blur{display:grid;gap:.55em}
+.nota{font-size:.7em;line-height:1.5;color:var(--a8);letter-spacing:.05em}
 #bg{position:fixed;inset:0;z-index:-1;background:var(--base) center/cover no-repeat}
 #bg.img{filter:blur(var(--blur)) saturate(.85);transform:scale(1.08)}
 #bg::after{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--deep) 70%,#000);opacity:var(--velo)}

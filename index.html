@@ -28,11 +28,12 @@
     <div class="sws" id="sws"></div>
     <div class="seg" data-k="acentoModo"><button data-v="fijo">Fijo</button><button data-v="fondo">Del fondo</button><button data-v="sitio">Por sitio</button></div>
     <h4>Fondo</h4>
-    <div class="seg" data-k="fondo"><button data-v="color">Color</button><button data-v="imagen">Imagen</button></div>
+    <div class="seg" data-k="fondo"><button data-v="transparente">Sin fondo</button><button data-v="color">Color</button><button data-v="imagen">Imagen</button></div>
     <div class="fila" id="fila-img"><button class="btn" id="b-img" type="button">Elegir imagen</button><button class="btn" id="b-noimg" type="button">Quitar</button></div>
+    <p class="nota" id="nota-tr">Deja ver lo que hay detrás si el navegador es transparente (Zen + waynyan). Con velo en 0 queda sin tinte.</p>
     <div class="fila" id="fila-color"><span class="lbl">Color base</span><input type="color" id="c-base"></div>
     <div class="lbl">Velo</div><div class="bars" data-k="velo"></div>
-    <div class="lbl">Desenfoque</div><div class="bars" data-k="blur"></div>
+    <div id="fila-blur"><div class="lbl">Desenfoque</div><div class="bars" data-k="blur"></div></div>
     <h4>Tarjetas</h4>
     <div class="seg" data-k="tarjetas"><button data-v="altas">Altas</button><button data-v="compactas">Compactas</button><button data-v="lista">Lista</button></div>
     <div class="lbl">Tamaño</div><div class="bars" data-k="escala"></div>

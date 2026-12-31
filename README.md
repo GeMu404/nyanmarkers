@@ -22,7 +22,7 @@ Pestaña nueva estilo **waynyan** para Chrome/Chromium y Firefox. No trae links 
 | `Esc` | cerrar / limpiar |
 
 ## Ajustes (`,`)
-Acento (fijo, sacado del fondo o por sitio), fondo color/imagen con velo y desenfoque, tarjetas altas/compactas/lista con tamaño, nombres verticales, íconos a color, frecuentes automáticos, abrir en pestaña nueva, reloj 24 h y segundos, buscador web, carpeta raíz de marcadores, exportar/importar ajustes.
+Acento (fijo, sacado del fondo o por sitio), fondo sin fondo (transparente, para Zen + waynyan) / color / imagen con velo y desenfoque, tarjetas altas/compactas/lista con tamaño, nombres verticales, íconos a color, frecuentes automáticos, abrir en pestaña nueva, reloj 24 h y segundos, buscador web, carpeta raíz de marcadores, exportar/importar ajustes.
 
 Por defecto usa una carpeta llamada `nyanmarkers`, `Speed Dial` o `Inicio` si existe; si no, la barra de marcadores.
 
